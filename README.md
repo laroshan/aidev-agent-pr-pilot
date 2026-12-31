@@ -11,7 +11,7 @@ What the data can't show is _why_:
 - whether CI passed;
 - what happened after the merge.
 
-The dataset has no CI results and no review or commit history for the human PRs. That gap is the reason for the study I'd like to do next.
+The dataset has no CI results and no review or commit history for the human PRs. That gap is what a fuller study would need to close.
 
 ![Figure 1](figures/figure1.png)
 
@@ -21,7 +21,7 @@ The dataset has no CI results and no review or commit history for the human PRs.
 
 ## 1. Question
 
-The question I want to study is **how developers decide when to trust, revise or reject a pull request written by a coding agent**. Wu, Li, Stolee and Xu (FSE 2026, [arXiv 2604.16393](https://arxiv.org/abs/2604.16393)) found that AI assistants make developers more focused on creating code and on evaluating and verifying the results the assistant generates. Autonomous agents push that verification into code review: a maintainer gets a finished PR and has to decide what to do with it.
+The broader question is **how developers decide when to trust, revise or reject a pull request written by a coding agent**. Wu, Li, Stolee and Xu (FSE 2026, [arXiv 2604.16393](https://arxiv.org/abs/2604.16393)) found that AI assistants make developers more focused on creating code and on evaluating and verifying the results the assistant generates. Autonomous agents push that verification into code review: a maintainer gets a finished PR and has to decide what to do with it.
 
 Trace data shows only the outcome of that decision. So this pilot asks three narrower questions:
 
@@ -67,7 +67,7 @@ What the schema check found:
 
 AIDev underlies 62 accepted MSR 2026 Mining Challenge papers and others listed on the dataset card. The ones closest to this pilot:
 
-- **Merge rate, agent vs. human:** the AIDev paper itself reports that agent PRs are accepted less often but processed faster ([2507.15003](https://arxiv.org/abs/2507.15003)). _Let's Make Every Pull Request Meaningful_ models merge outcomes for 40,214 human and agentic PRs ([2601.18749](https://arxiv.org/abs/2601.18749)). _Do AI-Generated Pull Requests Get Rejected More? (Yes but Why?)_ asks the same question (I've read only the title).
+- **Merge rate, agent vs. human:** the AIDev paper itself reports that agent PRs are accepted less often but processed faster ([2507.15003](https://arxiv.org/abs/2507.15003)). _Let's Make Every Pull Request Meaningful_ models merge outcomes for 40,214 human and agentic PRs ([2601.18749](https://arxiv.org/abs/2601.18749)). _Do AI-Generated Pull Requests Get Rejected More? (Yes but Why?)_ asks the same question (title only).
 - **Why agent PRs aren't merged:** _Where Do AI Coding Agents Fail?_ looks at 33k agent PRs and relates non-merge to size, task type, CI build results and review dynamics ([2601.15195](https://arxiv.org/abs/2601.15195)). _Why Are Agentic Pull Requests Merged or Rejected?_ finds that only 35.7% of rejected agent PRs reflect clear agent failures ([2605.22534](https://arxiv.org/abs/2605.22534)).
 - **Review:**
   - _On Autopilot?_ adds a human baseline. It reports that AI-co-authored PRs are merged faster with less feedback, and that about 80% of those from non-owners are merged without explicit review ([2601.13754](https://arxiv.org/abs/2601.13754)).
