@@ -1,6 +1,6 @@
 # Analysis plan (fixed before computing outcomes)
 
-Written 2026-11-02. By then I had inspected the schema, the PR-to-table coverage, creation dates, task types and author logins. I had **not** computed any outcome (merge, close, time to merge, reviews) for the sample or for the comparison steps below. The only outcome figures I had seen were the dataset-wide merged counts printed by the schema check (24,014 of 33,596 agent PRs, 5,081 of 6,618 human PRs). Any change to this plan after outcomes were computed is listed at the end with its reason.
+This plan was written after inspecting the schema, the PR-to-table coverage, creation dates, task types and author logins, and **before** computing any outcome (merge, close, time to merge, reviews) for the sample or for the comparison steps below. The only outcome figures seen at that point were the dataset-wide merged counts printed by the schema check (24,014 of 33,596 agent PRs, 5,081 of 6,618 human PRs). Any change to this plan after outcomes were computed is listed at the end with its reason.
 
 ## Data
 
@@ -81,7 +81,7 @@ Every step gets the same repo-cluster bootstrap CI.
 
 ## Changes after outcomes were computed
 
-All three changes were made on 2026-11-02, after the first full run of `04_analyze.py`. None of them changes a planned number: every bootstrap seed is fixed per step, so steps 0–4 and the matched-sample results are identical to the first run.
+All three changes were made after the first full run of `04_analyze.py`. None of them changes a planned number: every bootstrap seed is fixed per step, so steps 0–4 and the matched-sample results are identical to the first run.
 
 1. **Added step 1a** (raw tables, merged at snapshot, created by the window end). **Why:** step 1 changed two things at once, the time window (which shifts the agent mix towards Devin) and the outcome horizon. Step 1a separates the two.
 2. **Added a table of which agents' PRs each step compares.** It counts PRs only, with no outcomes. **Why:** to explain the jump between steps 0 and 1a.

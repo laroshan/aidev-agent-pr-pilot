@@ -201,7 +201,7 @@ Almost an even split, so neither group is reliably faster. Its interval (−0.19
 
 ## 10. Why these methods, and not others?
 
-Each choice below was made because of a specific property of this data. A reviewer may ask about any of them.
+Each choice below was made because of a specific property of this data.
 
 | We used | Instead of | Why |
 | --- | --- | --- |
@@ -216,7 +216,7 @@ Each choice below was made because of a specific property of this data. A review
 | **Merged within 30 days** | Survival analysis (time-to-event) | Survival analysis would use every PR's time, including unmerged ones, and is better for speed questions. It's a sensible next step; for a pilot, a fixed 30-day window is easier to explain. |
 | **One primary outcome** | Testing many outcomes, then correcting (e.g. Bonferroni) | Fixing one main outcome in advance avoids the multiple-testing problem. The other outcomes are reported as description, not tests. |
 
-**An honest weak spot:** the time-to-merge comparison uses only merged PRs. If the easy agent PRs are the ones that get merged, the agent group looks faster than it really is. Survival analysis or a model of the full process would fix that in the full study.
+**A known weak spot:** the time-to-merge comparison uses only merged PRs. If the easy agent PRs are the ones that get merged, the agent group looks faster than it really is. Survival analysis or a model of the full process would fix that in the full study.
 
 ## Quick reference
 
